@@ -2,6 +2,8 @@
 
 ### Frontend & UI Developer | 5+ Years of Experience | AI-Assisted Web Development
 
+# Portfolio: https://designwavee.com/
+
 I’m a Frontend & UI Developer with 5+ years of experience building responsive websites, e-commerce stores, web applications and premium digital experiences.
 
 I specialize in **HTML, CSS, SCSS, Bootstrap, JavaScript and WordPress**, with experience working on client projects across India, the USA, Qatar and Dubai.
