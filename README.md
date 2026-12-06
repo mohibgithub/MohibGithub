@@ -8,7 +8,7 @@ I specialize in **HTML, CSS, SCSS, Bootstrap, JavaScript and WordPress**, with e
 
 I also use AI tools like Claude, ChatGPT and Google AI Studio to speed up development, build modern interfaces, integrate features, review code, debug issues and refine user experiences.
 
-### 🚀 About Me
+### 🚀 About Me 
 
 - 💻 5+ years of experience in Frontend & UI Development.
 - 🌐 Experienced in responsive websites, e-commerce stores and web applications.
